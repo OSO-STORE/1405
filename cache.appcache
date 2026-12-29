@@ -1,14 +1,16 @@
 CACHE MANIFEST
-# rev 23
-# rev 6
+# v1.0.1 - PS4 14.05 Host Cache
 
+CACHE:
+./
 index.html
+main.js
+rpc_worker.js
 f.ttf
 goldhen.bin
-rpc_worker.js
+logo.png
 
 NETWORK:
 *
 
 FALLBACK:
-index.html index.html
